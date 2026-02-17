@@ -1,0 +1,44 @@
+.container {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: var(--shadow-glow);
+}
+
+.label {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: var(--text-secondary);
+    font-weight: 700;
+    width: 100%;
+}
+
+.canvas {
+    border-radius: var(--radius-md);
+    background: #000;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.legend {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.gradientBar {
+    flex: 1;
+    height: 4px;
+    margin: 0 1rem;
+    border-radius: 2px;
+    background: linear-gradient(to right, var(--accent-primary), var(--accent-secondary), var(--accent-alert));
+}
